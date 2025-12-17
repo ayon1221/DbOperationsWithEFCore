@@ -1,0 +1,4 @@
+D:\Ado_Dot_Net_Core\Hanuman_Ji\EFCore\P2_DbContext\DbOperationsWithEFCore\DependencyInjection\TightCoupling\TightCoupling\TightCoupling\bin\Debug\TightCoupling.exe
+D:\Ado_Dot_Net_Core\Hanuman_Ji\EFCore\P2_DbContext\DbOperationsWithEFCore\DependencyInjection\TightCoupling\TightCoupling\TightCoupling\bin\Debug\TightCoupling.pdb
+D:\Ado_Dot_Net_Core\Hanuman_Ji\EFCore\P2_DbContext\DbOperationsWithEFCore\DependencyInjection\TightCoupling\TightCoupling\TightCoupling\obj\x86\Debug\TightCoupling.exe
+D:\Ado_Dot_Net_Core\Hanuman_Ji\EFCore\P2_DbContext\DbOperationsWithEFCore\DependencyInjection\TightCoupling\TightCoupling\TightCoupling\obj\x86\Debug\TightCoupling.pdb

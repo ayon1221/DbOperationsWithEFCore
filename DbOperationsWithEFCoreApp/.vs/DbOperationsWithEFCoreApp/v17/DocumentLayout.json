@@ -3,16 +3,24 @@
   "WorkspaceRootPath": "D:\\Ado_Dot_Net_Core\\Hanuman_Ji\\EFCore\\P2_DbContext\\DbOperationsWithEFCore\\DbOperationsWithEFCoreApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4E2E9FF3-AA09-4F66-89B4-02248565E02B}|DbOperationsWithEFCoreApp\\DbOperationsWithEFCoreApp.csproj|d:\\ado_dot_net_core\\hanuman_ji\\efcore\\p2_dbcontext\\dboperationswithefcore\\dboperationswithefcoreapp\\dboperationswithefcoreapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{4E2E9FF3-AA09-4F66-89B4-02248565E02B}|DbOperationsWithEFCoreApp\\DbOperationsWithEFCoreApp.csproj|solutionrelative:dboperationswithefcoreapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{4E2E9FF3-AA09-4F66-89B4-02248565E02B}|DbOperationsWithEFCoreApp\\DbOperationsWithEFCoreApp.csproj|d:\\ado_dot_net_core\\hanuman_ji\\efcore\\p2_dbcontext\\dboperationswithefcore\\dboperationswithefcoreapp\\dboperationswithefcoreapp\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E2E9FF3-AA09-4F66-89B4-02248565E02B}|DbOperationsWithEFCoreApp\\DbOperationsWithEFCoreApp.csproj|solutionrelative:dboperationswithefcoreapp\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E2E9FF3-AA09-4F66-89B4-02248565E02B}|DbOperationsWithEFCoreApp\\DbOperationsWithEFCoreApp.csproj|d:\\ado_dot_net_core\\hanuman_ji\\efcore\\p2_dbcontext\\dboperationswithefcore\\dboperationswithefcoreapp\\dboperationswithefcoreapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E2E9FF3-AA09-4F66-89B4-02248565E02B}|DbOperationsWithEFCoreApp\\DbOperationsWithEFCoreApp.csproj|solutionrelative:dboperationswithefcoreapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4E2E9FF3-AA09-4F66-89B4-02248565E02B}|DbOperationsWithEFCoreApp\\DbOperationsWithEFCoreApp.csproj|d:\\ado_dot_net_core\\hanuman_ji\\efcore\\p2_dbcontext\\dboperationswithefcore\\dboperationswithefcoreapp\\dboperationswithefcoreapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{4E2E9FF3-AA09-4F66-89B4-02248565E02B}|DbOperationsWithEFCoreApp\\DbOperationsWithEFCoreApp.csproj|solutionrelative:dboperationswithefcoreapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4E2E9FF3-AA09-4F66-89B4-02248565E02B}|DbOperationsWithEFCoreApp\\DbOperationsWithEFCoreApp.csproj|d:\\ado_dot_net_core\\hanuman_ji\\efcore\\p2_dbcontext\\dboperationswithefcore\\dboperationswithefcoreapp\\dboperationswithefcoreapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4E2E9FF3-AA09-4F66-89B4-02248565E02B}|DbOperationsWithEFCoreApp\\DbOperationsWithEFCoreApp.csproj|solutionrelative:dboperationswithefcoreapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4E2E9FF3-AA09-4F66-89B4-02248565E02B}|DbOperationsWithEFCoreApp\\DbOperationsWithEFCoreApp.csproj|d:\\ado_dot_net_core\\hanuman_ji\\efcore\\p2_dbcontext\\dboperationswithefcore\\dboperationswithefcoreapp\\dboperationswithefcoreapp\\dboperationswithefcoreapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4E2E9FF3-AA09-4F66-89B4-02248565E02B}|DbOperationsWithEFCoreApp\\DbOperationsWithEFCoreApp.csproj|solutionrelative:dboperationswithefcoreapp\\dboperationswithefcoreapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E2E9FF3-AA09-4F66-89B4-02248565E02B}|DbOperationsWithEFCoreApp\\DbOperationsWithEFCoreApp.csproj|d:\\ado_dot_net_core\\hanuman_ji\\efcore\\p2_dbcontext\\dboperationswithefcore\\dboperationswithefcoreapp\\dboperationswithefcoreapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4E2E9FF3-AA09-4F66-89B4-02248565E02B}|DbOperationsWithEFCoreApp\\DbOperationsWithEFCoreApp.csproj|solutionrelative:dboperationswithefcoreapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,11 +30,40 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Ado_Dot_Net_Core\\Hanuman_Ji\\EFCore\\P2_DbContext\\DbOperationsWithEFCore\\DbOperationsWithEFCoreApp\\DbOperationsWithEFCoreApp\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DbOperationsWithEFCoreApp\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Ado_Dot_Net_Core\\Hanuman_Ji\\EFCore\\P2_DbContext\\DbOperationsWithEFCore\\DbOperationsWithEFCoreApp\\DbOperationsWithEFCoreApp\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "DbOperationsWithEFCoreApp\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T05:40:24.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DbOperationsWithEFCoreApp.csproj",
+              "DocumentMoniker": "D:\\Ado_Dot_Net_Core\\Hanuman_Ji\\EFCore\\P2_DbContext\\DbOperationsWithEFCore\\DbOperationsWithEFCoreApp\\DbOperationsWithEFCoreApp\\DbOperationsWithEFCoreApp.csproj",
+              "RelativeDocumentMoniker": "DbOperationsWithEFCoreApp\\DbOperationsWithEFCoreApp.csproj",
+              "ToolTip": "D:\\Ado_Dot_Net_Core\\Hanuman_Ji\\EFCore\\P2_DbContext\\DbOperationsWithEFCore\\DbOperationsWithEFCoreApp\\DbOperationsWithEFCoreApp\\DbOperationsWithEFCoreApp.csproj",
+              "RelativeToolTip": "DbOperationsWithEFCoreApp\\DbOperationsWithEFCoreApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-15T04:46:57.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "launchSettings.json",
               "DocumentMoniker": "D:\\Ado_Dot_Net_Core\\Hanuman_Ji\\EFCore\\P2_DbContext\\DbOperationsWithEFCore\\DbOperationsWithEFCoreApp\\DbOperationsWithEFCoreApp\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "DbOperationsWithEFCoreApp\\Properties\\launchSettings.json",
@@ -34,38 +71,33 @@
               "RelativeToolTip": "DbOperationsWithEFCoreApp\\Properties\\launchSettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-12-15T04:28:29.96Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-15T04:28:29.96Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\Ado_Dot_Net_Core\\Hanuman_Ji\\EFCore\\P2_DbContext\\DbOperationsWithEFCore\\DbOperationsWithEFCoreApp\\DbOperationsWithEFCoreApp\\appsettings.json",
               "RelativeDocumentMoniker": "DbOperationsWithEFCoreApp\\appsettings.json",
               "ToolTip": "D:\\Ado_Dot_Net_Core\\Hanuman_Ji\\EFCore\\P2_DbContext\\DbOperationsWithEFCore\\DbOperationsWithEFCoreApp\\DbOperationsWithEFCoreApp\\appsettings.json",
               "RelativeToolTip": "DbOperationsWithEFCoreApp\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2025-12-15T04:28:18.168Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\Ado_Dot_Net_Core\\Hanuman_Ji\\EFCore\\P2_DbContext\\DbOperationsWithEFCore\\DbOperationsWithEFCoreApp\\DbOperationsWithEFCoreApp\\Program.cs",
               "RelativeDocumentMoniker": "DbOperationsWithEFCoreApp\\Program.cs",
               "ToolTip": "D:\\Ado_Dot_Net_Core\\Hanuman_Ji\\EFCore\\P2_DbContext\\DbOperationsWithEFCore\\DbOperationsWithEFCoreApp\\DbOperationsWithEFCoreApp\\Program.cs",
               "RelativeToolTip": "DbOperationsWithEFCoreApp\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAuAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-15T04:28:10.65Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
             }
           ]
         }

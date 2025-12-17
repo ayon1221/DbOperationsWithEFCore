@@ -1,0 +1,4 @@
+D:\Ado_Dot_Net_Core\Hanuman_Ji\EFCore\P2_DbContext\DbOperationsWithEFCore\GenericClass\GenericClass\GenericClass\bin\Debug\GenericClass.exe
+D:\Ado_Dot_Net_Core\Hanuman_Ji\EFCore\P2_DbContext\DbOperationsWithEFCore\GenericClass\GenericClass\GenericClass\bin\Debug\GenericClass.pdb
+D:\Ado_Dot_Net_Core\Hanuman_Ji\EFCore\P2_DbContext\DbOperationsWithEFCore\GenericClass\GenericClass\GenericClass\obj\x86\Debug\GenericClass.exe
+D:\Ado_Dot_Net_Core\Hanuman_Ji\EFCore\P2_DbContext\DbOperationsWithEFCore\GenericClass\GenericClass\GenericClass\obj\x86\Debug\GenericClass.pdb
